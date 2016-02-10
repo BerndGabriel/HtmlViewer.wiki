@@ -27,7 +27,7 @@ New Features And Enhancements
 * Lazarus 1.4.0 Support
 * div. bugfixes
 
-For details download [HtmlViewer116.7z (3.5MB)](https://sourceforge.net/projects/htmlviewer/files/HtmlViewer-116.7z/download) or [HtmlViewer116.zip (8.0MB)](../archive/0f605421b17c4246e6fff4a1fa26ac42f2f69646.zip), start "FrameDem.exe", and click "What's new" or see [WhatsNew.html](http://www.fast-function-factory.de/HtmlViewer/WhatsNew116.html).
+For details download [HtmlViewer116.7z (3.5MB)](https://sourceforge.net/projects/htmlviewer/files/HtmlViewer-116.7z/download) or [HtmlViewer116.zip (8.0MB)](https://sourceforge.net/projects/htmlviewer/files/HtmlViewer-116.zip), start "FrameDem.exe", and click "What's new" or see [WhatsNew.html](http://www.fast-function-factory.de/HtmlViewer/WhatsNew116.html).
 
 ## Open Source Version History
 
