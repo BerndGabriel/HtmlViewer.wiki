@@ -46,7 +46,7 @@ For details download [HtmlViewer116.7z (3.5MB)](https://sourceforge.net/projects
 
 The well-known HTMLViewer components previously sold by PBear.com are in the public domain since 2008!
 
-To ensure that these components stay usable for a long time to come, we (the HTMLViewer project team) will be maintaining it's codebase from now on.
+To ensure that these components stay usable for a long time to come, we (the HTMLViewer project team) are maintaining it's codebase since then.
 
 |Date|Event|
 |:---|:----|
