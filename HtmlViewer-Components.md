@@ -15,13 +15,13 @@ For a detailed list and demonstration of features start "FrameDem.exe".
 ## Latest Version: HtmlViewer 11.6 (released: 2015-06-30)
 New Features And Enhancements
 
-    Delphi XE8 Support
-    Lazarus 1.4.0 Support
-    div. bugfixes
+* Delphi XE8 Support
+* Lazarus 1.4.0 Support
+* div. bugfixes
 
-For details download HtmlViewer116.7z (3.5MB) or HtmlViewer116.zip (8.0MB), start "FrameDem.exe", and click "What's new" or see [WhatsNew.html](http://www.fast-function-factory.de/HtmlViewer/WhatsNew116.html).
+For details download [HtmlViewer116.7z (3.5MB)](https://sourceforge.net/projects/htmlviewer/files/HtmlViewer-116.7z/download) or [HtmlViewer116.zip (8.0MB)](../archive/0f605421b17c4246e6fff4a1fa26ac42f2f69646.zip), start "FrameDem.exe", and click "What's new" or see [WhatsNew.html](http://www.fast-function-factory.de/HtmlViewer/WhatsNew116.html).
 
-## Open source version history
+## Open Source Version History
 
 |Date|Released Version|Branch (Including Fixes)|
 |:---|:------|:-------|
@@ -40,6 +40,10 @@ The well-known HTMLViewer components previously sold by PBear.com are in the pub
 
 To ensure that these components stay usable for a long time to come, we (the HTMLViewer project team) will be maintaining it's codebase from now on.
 
-As of 2009-07-10 this project replaced the SF hosted HTMLViewer project, which now hosts the releases only.
+|Date|Event|
+|:---|:----|
+|2015-06-30|This project replaced the Google Code hosted THTMLViewer project, as Google Code has gone down.|
+|2009-07-10|The Google Code hosted THTMLViewer project replaced the SF hosted HTMLViewer project, which since then hosts the releases only.|
+|2008|HTMLViewer components previously sold by PBear.com go to the SourceForge hosted HTMLViewer project|
 
 We'd like to thank the original author of the HTMLViewer components, David Baldwin, for all his hard work and his generous donation of this code to the public domain!
