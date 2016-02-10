@@ -1,0 +1,44 @@
+# HTML Viewer Components for Delphi, Lazarus and C++Builder
+
+The HtmlViewer component set consists of the THtmlViewer, TFrameViewer, and TFrameBrowser components. All three are HTML document display components:
+
+THtmlViewer * The basic component. * THtmlViewer displays single (non-frame) documents. * It also forms the basis for the other two components.
+
+TFrameViewer * Displays both frame and single HTML documents. * TFrameViewer is oriented more for local file system use.
+
+TFrameBrowser * Also displays frame and single HTML documents. * TFrameBrower is oriented for use with local file systems and toward Internet style protocols and URL usage. * Additional code and/or components are generally required to get data from other sources than the local file system.
+
+These components support most of the HTML 3.2 specifications with many additional popular HTML 4 and 5 enhancements. Many Cascading Style Sheet properties are also supported.
+
+For a detailed list and demonstration of features start "FrameDem.exe".
+# Latest Version: HtmlViewer 11.6 (released: 2015-06-30)
+New Features And Enhancements
+
+    Delphi XE8 Support
+    Lazarus 1.4.0 Support
+    div. bugfixes
+
+For details download HtmlViewer116.7z (3.5MB) or HtmlViewer116.zip (8.0MB), start "FrameDem.exe", and click "What's new" or see [WhatsNew.html](http://www.fast-function-factory.de/HtmlViewer/WhatsNew116.html).
+
+# Open source version history
+
+|Date|Released Version|Branch (Including Fixes)|
+|:---|:------|:-------|
+|2015-06-30|[11.6](../tree/0f605421b17c4246e6fff4a1fa26ac42f2f69646)|[HtmlViewer-11.6](../tree/HtmlViewer-11.6)|
+|2014-06-30|[11.5](../tree/191647a12fa0c18296166c719f55e5532ef26b6d)|[HtmlViewer-11.5](../tree/HtmlViewer-11.5)| 
+|2013-06-30|[11.4](../tree/887846b546a36e7bc665e7b72c217ddafcbd4c6f)|[HtmlViewer-11.4](../tree/HtmlViewer-11.4)| 
+|2012-07-01|[11.3](../tree/280dd52861f1ad552fd8fae08329c955ead6f2d4)| |
+|2012-02-29|[11.2](../tree/3dbfe35af9a19c46ffe66e1ba437390cff7e964a)| |
+|2011-12-16|[11.1](../tree/4bbaf87c4e4594aa2ebe3ecddac4af91fc3eb0a0)| |
+|2011-11-29|[11.0](../tree/62b7c601bf34b2f812e9a4350cc12c20abdf8747)| | 
+|2011-11-29|[10.2](../tree/62b7c601bf34b2f812e9a4350cc12c20abdf8747)| |
+
+# Project History
+
+The well-known HTMLViewer components previously sold by PBear.com are in the public domain since 2008!
+
+To ensure that these components stay usable for a long time to come, we (the HTMLViewer project team) will be maintaining it's codebase from now on.
+
+As of 2009-07-10 this project replaced the SF hosted HTMLViewer project, which now hosts the releases only.
+
+We'd like to thank the original author of the HTMLViewer components, David Baldwin, for all his hard work and his generous donation of this code to the public domain!
