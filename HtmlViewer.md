@@ -1,4 +1,4 @@
-# HTML Viewer Components for Delphi, Lazarus and C++Builder
+## HTML Viewer Components for Delphi, Lazarus and C++Builder
 
 The HtmlViewer component set consists of the THtmlViewer, TFrameViewer, and TFrameBrowser components. All three are HTML document display components:
 
@@ -11,7 +11,8 @@ TFrameBrowser * Also displays frame and single HTML documents. * TFrameBrower is
 These components support most of the HTML 3.2 specifications with many additional popular HTML 4 and 5 enhancements. Many Cascading Style Sheet properties are also supported.
 
 For a detailed list and demonstration of features start "FrameDem.exe".
-# Latest Version: HtmlViewer 11.6 (released: 2015-06-30)
+
+## Latest Version: HtmlViewer 11.6 (released: 2015-06-30)
 New Features And Enhancements
 
     Delphi XE8 Support
@@ -20,7 +21,7 @@ New Features And Enhancements
 
 For details download HtmlViewer116.7z (3.5MB) or HtmlViewer116.zip (8.0MB), start "FrameDem.exe", and click "What's new" or see [WhatsNew.html](http://www.fast-function-factory.de/HtmlViewer/WhatsNew116.html).
 
-# Open source version history
+## Open source version history
 
 |Date|Released Version|Branch (Including Fixes)|
 |:---|:------|:-------|
@@ -33,7 +34,7 @@ For details download HtmlViewer116.7z (3.5MB) or HtmlViewer116.zip (8.0MB), star
 |2011-11-29|[11.0](../tree/62b7c601bf34b2f812e9a4350cc12c20abdf8747)| | 
 |2011-11-29|[10.2](../tree/62b7c601bf34b2f812e9a4350cc12c20abdf8747)| |
 
-# Project History
+## Project History
 
 The well-known HTMLViewer components previously sold by PBear.com are in the public domain since 2008!
 
