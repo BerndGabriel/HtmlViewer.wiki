@@ -20,19 +20,22 @@ These components support most of the HTML 3.2 specifications with many additiona
 
 For a detailed list and demonstration of features start "FrameDem.exe".
 
-## Latest Version: HtmlViewer 11.6 (released: 2015-06-30)
+## Latest Version: HtmlViewer 11.7 (released: 2016-09-20)
 New Features And Enhancements
 
-* Delphi XE8 Support
-* Lazarus 1.4.0 Support
+* Delphi 10 Support
+* C++Builder 10 Support
+* Lazarus 1.6 Support (Windows, Linux)
+* Lazarus 0.9.30 Support (Raspbian)
 * div. bugfixes
 
-For details download [HtmlViewer116.7z (3.5MB)](https://sourceforge.net/projects/htmlviewer/files/HtmlViewer-116.7z/download) or [HtmlViewer116.zip (8.0MB)](https://sourceforge.net/projects/htmlviewer/files/HtmlViewer-116.zip/download), start "FrameDem.exe", and click "What's new" or see [WhatsNew.html](http://www.fast-function-factory.de/HtmlViewer/WhatsNew116.html).
+For details download [HtmlViewer117.7z (3.6MB)](https://sourceforge.net/projects/htmlviewer/files/HtmlViewer-117.7z/download) or [HtmlViewer116.zip (8.3MB)](https://sourceforge.net/projects/htmlviewer/files/HtmlViewer-117.zip/download), start "FrameDem.exe", and click "What's new" or see [WhatsNew.html](http://www.fast-function-factory.de/HtmlViewer/WhatsNew117.html).
 
 ## Open Source Version History
 
 |Date|Released Version|Branch (Including Fixes)|
 |:---|:------|:-------|
+|2016-09-20|[11.7](../tree/5691b8b1296dd9888a7cab096664351f6cfe663f)|[HtmlViewer-11.7](../tree/HtmlViewer-11.7)|
 |2015-06-30|[11.6](../tree/0f605421b17c4246e6fff4a1fa26ac42f2f69646)|[HtmlViewer-11.6](../tree/HtmlViewer-11.6)|
 |2014-06-30|[11.5](../tree/191647a12fa0c18296166c719f55e5532ef26b6d)|[HtmlViewer-11.5](../tree/HtmlViewer-11.5)| 
 |2013-06-30|[11.4](../tree/887846b546a36e7bc665e7b72c217ddafcbd4c6f)|[HtmlViewer-11.4](../tree/HtmlViewer-11.4)| 
