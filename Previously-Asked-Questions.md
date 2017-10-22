@@ -1,0 +1,2 @@
+Before you add another question to the issues please check 
+[the list of previously asked questions](https://github.com/BerndGabriel/HtmlViewer/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquestion%20) if some asked it before.
